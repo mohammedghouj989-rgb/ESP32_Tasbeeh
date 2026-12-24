@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "makerlab")(type "KiCad")(uri "${KIPRJMOD}/makerlab.kicad_sym")(options "")(descr "MakerLab parts"))
+)
